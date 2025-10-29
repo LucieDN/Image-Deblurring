@@ -27,7 +27,7 @@ where $H$ represents the blurring operator. Because $H$ is often ill\-conditione
 
 # Implementation
 
-The code is written in **Matlab**. A more detailed report can be find in `Report/report.md`. It uses the following key scripts: 
+The code is written in **Matlab**. A more detailed report can be found in `Report/report.md`. It uses the following key scripts: 
 
 |||
 | :-- | :-- |
